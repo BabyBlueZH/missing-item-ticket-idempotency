@@ -1,0 +1,22 @@
+拒绝访问。
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< lab:missing-item-ticket >-----------------------
+[INFO] Building missing-item-ticket 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ missing-item-ticket ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.905 s
+[INFO] Finished at: 2026-11-19T00:47:23+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-resources-plugin:3.5.0:resources (default-resources) on project missing-item-ticket: Cannot create resource output directory: C:\Users\HP\Documents\Codex\2026-11-19\goal-github-plugin-github-openai-curated\target\classes -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

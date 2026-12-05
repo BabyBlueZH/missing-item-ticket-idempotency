@@ -1,0 +1,69 @@
+拒绝访问。
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< lab:missing-item-ticket >-----------------------
+[INFO] Building missing-item-ticket 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ missing-item-ticket ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ missing-item-ticket ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ missing-item-ticket ---
+[INFO] skip non existing resourceDirectory D:\GitHub_Program\loopforge-missing-item-ticket\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ missing-item-ticket ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ missing-item-ticket ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running lab.ticket.TicketMySqlTest
+00:53:52.498 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration lab.ticket.TicketApplication for test class lab.ticket.TicketMySqlTest
+00:53:52.667 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration lab.ticket.TicketApplication for test class lab.ticket.TicketMySqlTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-11-19T00:53:53.313+08:00  INFO 4164 --- [missing-item-ticket] [           main] lab.ticket.TicketMySqlTest               : Starting TicketMySqlTest using Java 21.0.4 with PID 4164 (started by HP in D:\GitHub_Program\loopforge-missing-item-ticket)
+2026-11-19T00:53:53.316+08:00  INFO 4164 --- [missing-item-ticket] [           main] lab.ticket.TicketMySqlTest               : No active profile set, falling back to 1 default profile: "default"
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.18.1 
+2026-11-19T00:53:56.482+08:00  INFO 4164 --- [missing-item-ticket] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.web.context.support.GenericWebApplicationContext@34819867
+2026-11-19T00:53:56.746+08:00  INFO 4164 --- [missing-item-ticket] [           main] lab.ticket.TicketMySqlTest               : Started TicketMySqlTest in 3.96 seconds (process running for 6.008)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-11-19T00:53:57.680+08:00  INFO 4164 --- [missing-item-ticket] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-19T00:53:58.395+08:00  INFO 4164 --- [missing-item-ticket] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@56d5460f
+2026-11-19T00:53:58.399+08:00  INFO 4164 --- [missing-item-ticket] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+database=loopforge_ticket_lab server_version=8.0.43
+2026-11-19T00:53:58.547+08:00  INFO 4164 --- [missing-item-ticket] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-19T00:53:58.547+08:00  INFO 4164 --- [missing-item-ticket] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-19T00:53:58.551+08:00  INFO 4164 --- [missing-item-ticket] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+concurrent application=146ec027-b539-44c7-83d6-2d4a6cc70e8d before=0 rows=1 storedId=7 responses=[Submission[status=201, ticketNo=7, created=true], Submission[status=200, ticketNo=7, created=false]]
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.963 s -- in lab.ticket.TicketMySqlTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12.223 s
+[INFO] Finished at: 2026-11-19T00:54:00+08:00
+[INFO] ------------------------------------------------------------------------

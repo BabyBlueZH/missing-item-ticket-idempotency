@@ -1,0 +1,15 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0">
+    <localRepository>D:/MavenRepository/repository</localRepository>
+    <profiles>
+        <profile>
+            <id>cached-repositories</id>
+            <repositories>
+                <repository><id>aliyunmaven</id><url>https://maven.aliyun.com/repository/public</url></repository>
+            </repositories>
+            <pluginRepositories>
+                <pluginRepository><id>aliyunmaven</id><url>https://maven.aliyun.com/repository/public</url></pluginRepository>
+            </pluginRepositories>
+        </profile>
+    </profiles>
+    <activeProfiles><activeProfile>cached-repositories</activeProfile></activeProfiles>
+</settings>

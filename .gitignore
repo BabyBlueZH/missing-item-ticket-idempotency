@@ -1,0 +1,30 @@
+# Build artifacts & archives
+/target/
+*.zip
+*.class
+*.jar
+
+# IDE & OS
+/.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Temporary local validation runtime directories & scratch logs
+/work/mysql-validation-*/
+/work/npm-retry-cache/
+/work/validation-classes/
+/work/library-metadata-*/
+/work/maven-compile.log
+/work/maven-integration.log
+/work/maven-integration-verified.log
+/work/maven-validation-compile.log
+/work/mysql-init.log
+/work/mysql-local-init.log
+/work/mysql-server.log

@@ -1,0 +1,139 @@
+{
+  "version": "1.3",
+  "task_id": "missing-item-ticket",
+  "task_slug": "missing-item-ticket",
+  "run_mode": "auto",
+  "runtime_mode": "ide",
+  "size_class": "small",
+  "current_stage": "SOLO",
+  "last_event": "workflow_initialized",
+  "next_target": "solo-developer",
+  "last_error": null,
+  "workspace_root": "C:\\Users\\HP\\Documents\\Codex\\2026-11-19\\goal-github-plugin-github-openai-curated",
+  "artifacts_dir": "C:\\Users\\HP\\Documents\\Codex\\2026-11-19\\goal-github-plugin-github-openai-curated\\artifacts\\missing-item-ticket",
+  "created_at": "2026-11-19T00:35:14.819365+08:00",
+  "updated_at": "2026-11-19T00:35:37.4787059+08:00",
+  "project_config": {
+    "name": "missing-item-ticket",
+    "default_branch": "",
+    "coding_standards": "JDK 21, Spring Boot, MyBatis-Plus, MySQL InnoDB"
+  },
+  "stages": {
+    "SOLO": {
+      "status": "in_progress",
+      "executor": "solo-developer",
+      "description": "单 agent 全流程（仅当 size_class==small 时启用，否则保持 skipped）",
+      "artifact_path": null,
+      "artifact_http": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": "2026-11-19T00:35:37.4787059+08:00",
+      "completed_at": null,
+      "self_check": null
+    },
+    "TASK-01": {
+      "status": "pending",
+      "executor": "main",
+      "description": "需求分析 + superpowers:brainstorming 澄清",
+      "artifact_path": null,
+      "artifact_http": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    },
+    "TASK-02": {
+      "status": "pending",
+      "executor": "architect",
+      "description": "技术方案设计 + 执行计划文档",
+      "artifact_path": null,
+      "artifact_http": null,
+      "execution_plan_path": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    },
+    "TASK-03": {
+      "status": "pending",
+      "executor": "developer",
+      "description": "代码实现（并行 spawn sub-developer）",
+      "artifact_path": null,
+      "artifact_http": null,
+      "parallel_tasks_summary": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    },
+    "CODE-REVIEW": {
+      "status": "pending",
+      "executor": "code-reviewer",
+      "description": "代码审查（规范、安全、性能、SQL 等）",
+      "artifact_path": null,
+      "artifact_http": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    },
+    "TASK-04": {
+      "status": "pending",
+      "executor": "test-engineer",
+      "description": "根据项目现有体系补充并执行必要测试",
+      "artifact_path": null,
+      "artifact_http": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    },
+    "TASK-05": {
+      "status": "pending",
+      "executor": "knowledge-engineer",
+      "description": "知识沉淀",
+      "artifact_path": null,
+      "artifact_http": null,
+      "review_result": null,
+      "review_comment": null,
+      "retry_count": 0,
+      "started_at": null,
+      "completed_at": null,
+      "self_check": null
+    }
+  },
+  "decisions": [
+    {
+      "kind": "source_asset_fallback",
+      "reason": "npm install returned ENOTFOUND; Codex entry and runtime materials read from official Tencent/LoopForge commit 01ef8dd9a578c042df9c4a9c2ece019239f7ec4d"
+    },
+    {
+      "kind": "size_class",
+      "reason": "Fresh workspace, one endpoint, one table, one integration class, five implementation and test files"
+    }
+  ],
+  "summary": {
+    "status": "not_started",
+    "report_path": null,
+    "completed_at": null
+  },
+  "rules_loaded": {
+    "solo-developer": [
+      "global",
+      "developer",
+      "lang-golang",
+      "sql-standard"
+    ]
+  }
+}
